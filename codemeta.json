@@ -1,0 +1,40 @@
+{
+    "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+    "@type": "SoftwareSourceCode",
+    "name": "GROBID Paper Analyzer",
+    "description": "A Python tool that analyzes 10 open-access scientific articles using GROBID to generate word clouds, figure counts, and link extraction reports.",
+    "version": "1.0.0",
+    "license": "https://spdx.org/licenses/MIT",
+    "programmingLanguage": ["Python"],
+    "runtimePlatform": "Python 3.9+",
+    "operatingSystem": ["Windows"],
+    "dateCreated": "2026-03-11",
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Isabel"
+        }
+    ],
+    "keywords": [
+        "GROBID",
+        "text mining",
+        "open access",
+        "FAIR principles",
+        "scientific articles",
+        "word cloud",
+        "bibliometrics",
+        "minería de datos",
+        "acceso libre",
+        "principios FAIR",
+        "nube de palabras"
+    ],
+    "softwareRequirements": [
+        "Python >= 3.9",
+        "Docker (for GROBID server)",
+        "grobid-client-python",
+        "lxml",
+        "matplotlib",
+        "wordcloud",
+        "requests"
+    ]
+}

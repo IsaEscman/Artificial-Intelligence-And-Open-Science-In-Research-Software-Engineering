@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+title: "GROBID Paper Analyzer: AI and Open Science in Research Software Engineering"
+message: "If you use this software, please cite it as below."
+type: software
+authors:
+  - given-names: Isabel
+    affiliation: Universidad Politécnica de Madrid
+date-released: "09-03-2026"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/isabe/Artificial-Intelligence-And-Open-Science-In-Research-Software-Engineering"
+keywords:
+  - GROBID
+  - text mining
+  - open access
+  - FAIR principles
+  - word cloud
+  - bibliometrics
+  - minería de datos
+  - acceso libre
+  - principios FAIR
+  - nube de palabras
+abstract: >-
+  A Python tool that analyzes 10 open-access scientific articles using GROBID.
+  It generates a keyword word cloud from abstracts, a visualization of figures
+  per article, and a list of links found in each paper following FAIR
+  (Findable, Accessible, Interoperable, Reusable) principles.
+
+  Este código genera una nube de palabras clave a partir de los abstracts de 10 artículos,
+  además, genera un gráfico de barras con el número de figuras por artículo y también
+  genera un archivo con los enlaces encontrados en estos. Esta práctica sigue los principios
+  FAIR (Findable, Accessible, Interoperable, Reusable) porque los datos generados son 
+  fácilmente accesibles, reutilizables y reproducibles por otros investigadores, 
+  promoviendo la transparencia y la colaboración en la comunidad científica.
